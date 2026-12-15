@@ -175,7 +175,7 @@ make classification-replay WORKERS=2
 make verify-full WORKERS=2
 ```
 
-Requirements: Lean/mathlib v4.35.0, Git, Python 3.12+, Make and a C++20 compiler
+Requirements: Lean/mathlib v4.37.0, Git, Python 3.12+, Make and a C++20 compiler
 with OpenMP. No SAT solver, OR-Tools or GPU is required. The toolchain and project
 dependencies are pinned in `lean-toolchain` and `lake-manifest.json`.
 

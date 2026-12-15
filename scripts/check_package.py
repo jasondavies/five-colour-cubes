@@ -40,7 +40,7 @@ assert re.fullmatch('[0-9a-f]{40}', packages['colour_cubes_core']['rev'])
 for dep in config['require']:
  assert packages[dep['name']]['inputRev']==dep['rev']
  assert packages[dep['name']]['url']==dep['git']
-assert (root/'lean-toolchain').read_text().strip()=='leanprover/lean4:v4.35.0'
+assert (root/'lean-toolchain').read_text().strip()=='leanprover/lean4:v4.37.0'
 for path in [*(root/'FiveColour').rglob('*.lean'), root/'Solution.lean']:
  assert not re.search(r'\bsorry\b|\bnative_decide\b|^\s*axiom\s',path.read_text(),re.M),path
 # Statement holes are confined to the standalone challenge, never imported by proofs.
