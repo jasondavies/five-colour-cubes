@@ -90,7 +90,7 @@ From the extracted directory:
   lake exe cache get
   make verify-full WORKERS=2
 
-Lean 4.35.0, Git, Python 3.12+, Make and a C++20/OpenMP compiler are required.
+Lean 4.37.0, Git, Python 3.12+, Make and a C++20/OpenMP compiler are required.
 Only the toolchain and public mathlib dependencies need network access. The shared
 colour-cubes-core dependency is bundled at its exact pinned Git revision.
 
